@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="AuthAPI.Tests/AuthAPI.Tests.csproj" />
+  <Project Path="AuthAPI/AuthAPI.csproj" />
+</Solution>
